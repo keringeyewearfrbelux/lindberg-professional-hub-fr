@@ -1,0 +1,4 @@
+Ajoutez votre vidéo 1080p dans ce dossier assets avec ce nom exact :
+Lindberg Video.mp4
+
+Important : GitHub est sensible aux majuscules, espaces et extensions.
